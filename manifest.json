@@ -1,0 +1,9 @@
+{
+  "id": "quadpads-pad",
+  "name": "QuadPads Pad",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "A capture pad for your vault that turns quick jots into filed notes on demand. Drafts stay in the note where the pad is embedded, and can be used in the sidebar or inline in a note.",
+  "author": "daniel0128",
+  "isDesktopOnly": true
+}
